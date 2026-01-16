@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>स्वर संगम — The Harmony of Sounds</title>
+
+  <!-- 🌐 Fonts & CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🎵 Page Title -->
+  <h1 class="title">🎶 स्वर संगम — The Harmony of Sounds 🎶</h1>
+
+  <!-- 🎼 Icon Grid with Instruments -->
+  <div class="icon-grid">
+    <!-- Tabla Card -->
+    <div class="icon-container">
+      <div class="pulse-ring" data-id="tabla"></div>
+      <div class="icon" data-sound="tabla">
+        <img src="images/tabla.png" alt="Tabla" />
+        <p>Tabla</p>
+        <div class="ripple"></div>
+        <small class="info">Tabla: Twin hand drums used in Hindustani classical music.</small>
+      </div>
+    </div>
+
+    <!-- Flute Card -->
+    <div class="icon-container">
+      <div class="pulse-ring" data-id="flute"></div>
+      <div class="icon" data-sound="flute">
+        <img src="images/flute.png" alt="Flute" />
+        <p>Flute</p>
+        <div class="ripple"></div>
+        <small class="info">Bansuri: A bamboo flute played by Lord Krishna, symbolizing peace and love.</small>
+      </div>
+    </div>
+
+    <!-- Sitar Card -->
+    <div class="icon-container">
+      <div class="pulse-ring" data-id="sitar"></div>
+      <div class="icon" data-sound="sitar">
+        <img src="images/sitar.png" alt="Sitar" />
+        <p>Sitar</p>
+        <div class="ripple"></div>
+        <small class="info">Sitar: Iconic string instrument with sympathetic strings and deep tones.</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🌟 Full-width Yaman Drut Card -->
+  <div class="yaman-container">
+    <div class="pulse-ring" data-id="yaman"></div>
+    <div class="yaman-icon icon" data-sound="yaman">
+      <img src="images/yaman.png" alt="Yaman Drut" />
+      <p>Yaman Drut</p>
+      <div class="ripple"></div>
+      <small class="info">
+        Experience the divine fusion of Tabla, Flute & Sitar.<br/>
+        Raga Yaman Drut —<br/>
+        Sitar: Purbayan Chatterjee<br/>
+        Flute: Rakesh Chaurasia<br/>
+        Tabla: Ojas Adhiya & Satyajit Talwalkar
+      </small>
+    </div>
+  </div>
+
+  <!-- 🎵 Floating Notes Container -->
+  <div id="floating-notes"></div>
+
+  <!-- ⚙️ JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
